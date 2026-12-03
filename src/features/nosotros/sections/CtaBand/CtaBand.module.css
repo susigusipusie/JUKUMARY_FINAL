@@ -1,0 +1,54 @@
+.ctaBand {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(2, 55, 77, 0.82), rgba(2, 55, 77, 0.56)),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85')
+      center 55% / cover;
+}
+
+.inner {
+  width: min(850px, calc(100% - 64px));
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.45px;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.text {
+  font-size: 12px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.action {
+  white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+  .ctaBand {
+    padding: 24px 0;
+  }
+
+  .inner {
+    width: calc(100% - 36px);
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}

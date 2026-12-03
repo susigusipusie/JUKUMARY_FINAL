@@ -1,0 +1,64 @@
+.story {
+  padding: 28px 0 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 54px;
+  align-items: center;
+}
+
+.copy p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #294c65;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.45px;
+  color: #103b60;
+  margin-bottom: 9px;
+}
+
+.action {
+  margin-top: 2px;
+}
+
+.image {
+  height: 212px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 620px) {
+  .story {
+    padding: 30px 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .image {
+    height: 205px;
+    grid-row: 1;
+  }
+
+  .copy p {
+    font-size: 12px;
+  }
+}

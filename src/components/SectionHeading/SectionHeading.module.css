@@ -1,0 +1,28 @@
+.heading {
+  text-align: center;
+  margin: 0 auto 34px;
+}
+
+.heading::before {
+  content: '';
+  display: block;
+  width: 34px;
+  height: 2px;
+  background: var(--ocean);
+  margin: 0 auto 14px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(29px, 3vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.6px;
+  margin-bottom: 7px;
+  color: #102f49;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}

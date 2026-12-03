@@ -1,0 +1,133 @@
+.location {
+  background: #f5f2ec;
+  padding: 25px 0 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 38px;
+  align-items: center;
+}
+
+.line {
+  width: 34px;
+  height: 2px;
+  background: var(--cyan);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 29px;
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #103d6b;
+  max-width: 270px;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-size: 12px;
+  line-height: 1.55;
+  color: #315677;
+  max-width: 310px;
+  margin: 0 0 17px;
+}
+
+.mapLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid #164a79;
+  border-radius: 999px;
+  padding: 10px 17px;
+  color: #164a79;
+  font-size: 10px;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s;
+}
+
+.mapLink:hover {
+  background: #164a79;
+  color: #fff;
+}
+
+.mapLink svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.mapVisual {
+  height: 218px;
+  border-radius: 11px;
+  overflow: hidden;
+  position: relative;
+  background: #e2e8e5;
+}
+
+.mapVisual iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: saturate(0.8);
+}
+
+.pinCard {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  background: #fff;
+  padding: 10px 14px;
+  border-radius: 7px;
+  box-shadow: 0 4px 15px rgba(18, 58, 89, 0.12);
+  min-width: 190px;
+  font-size: 10px;
+  color: #173d62;
+  pointer-events: none;
+}
+
+.pinCard strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.pinCard span {
+  display: block;
+  color: #6d8291;
+  font-size: 9px;
+}
+
+.pinAction {
+  color: var(--ocean) !important;
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 680px) {
+  .location {
+    padding: 26px 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .mapVisual {
+    height: 220px;
+  }
+}

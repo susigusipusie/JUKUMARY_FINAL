@@ -1,0 +1,90 @@
+.why {
+  padding: 19px 0 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.image {
+  width: 100%;
+  height: 216px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.copy :global(.section-mark) {
+  margin-bottom: 11px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.45px;
+  color: #103b60;
+  margin-bottom: 9px;
+}
+
+.lead {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.checkList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 13px;
+}
+
+.checkList li {
+  font-size: 12px;
+  margin: 7px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkList li::before {
+  content: '✓';
+  width: 14px;
+  height: 14px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ocean);
+  color: #fff;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+@media (max-width: 850px) {
+  .grid {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 620px) {
+  .why {
+    padding: 28px 0;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .image {
+    height: 205px;
+  }
+
+  .title {
+    font-size: 27px;
+  }
+}

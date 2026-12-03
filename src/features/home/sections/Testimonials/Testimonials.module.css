@@ -1,0 +1,67 @@
+.testimonials {
+  padding: 60px 0 52px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.quote {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 20px 17px;
+  background: #fff;
+  min-height: 155px;
+}
+
+.quoteMark {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  color: var(--ocean);
+  line-height: 0.6;
+  vertical-align: -8px;
+  margin-right: 7px;
+}
+
+.quote p {
+  display: inline;
+  font-size: 12px;
+  line-height: 1.65;
+  color: #405b6d;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.person img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.person strong {
+  display: block;
+  font-size: 11px;
+}
+
+.person small {
+  font-size: 10px;
+  color: var(--muted);
+}
+
+@media (max-width: 620px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .quote {
+    min-height: unset;
+  }
+}
